@@ -1,0 +1,7 @@
+# Nunca versionar segredos nem ferramentas de build
+*.keystore
+keystore-password.txt
+tools/
+build/
+*.idsig
+cofre.txt

@@ -1,0 +1,31 @@
+BLOCKRIPT 2.0 - SIMPLES ASSIM
+=============================
+
+COMO USAR
+1. Abra o Blockript.
+2. No celular, ele pede primeiro a senha/PIN/digital do proprio celular.
+3. Crie a senha do Blockript (uma frase longa, so sua).
+4. Escreva. Ele salva TRANCADO dentro do proprio app, sozinho.
+5. Para ler de novo: senha do celular + senha do Blockript.
+
+No Windows e igual, sem a senha do celular: so a senha do Blockript.
+O caderno trancado fica guardado na pasta do usuario
+(AppData/Roaming/Blockript/cofre.txt), sempre criptografado.
+
+SEGURANCA
+- AES-256-GCM + PBKDF2-SHA256 (600 mil repeticoes, sal aleatorio).
+- Sem internet, sem conta, sem servidor, zero permissoes no Android.
+- Captura de tela bloqueada no Android.
+- Tranca sozinho apos 5 minutos sem uso.
+- Sem a senha do Blockript, ninguem abre. Nao existe recuperacao.
+- Guarde uma copia: botao "Exportar copia .txt" dentro do app.
+
+INSTALAR
+Android: toque no Blockript.apk e autorize "apps desconhecidos"
+so para essa instalacao. Depois desligue essa permissao.
+Windows: dois cliques no Blockript.exe. Se o SmartScreen avisar,
+"Mais informacoes" -> "Executar assim mesmo" (sem assinatura paga).
+
+HASHES SHA-256 (versao 2.0)
+APK: f618cc818103fe2411f1cde88367e98b2fde0ac89d1db5c0ca8a604bbda494cd
+EXE: 61b45aa633d598e8054235381026dfca25323ca9b4c2e75e7c9337b6eccd3e4f
